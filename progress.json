@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:23:07.275Z",
+  "generated_at": "2026-12-03T17:09:42.999Z",
   "items": {
     "problem:489": {
       "kind": "problem",
@@ -494,6 +494,17 @@
       "last_pushed_at": "2026-12-02T18:23:04.888Z",
       "language": "python",
       "lines": 83
+    },
+    "math:681": {
+      "kind": "math",
+      "id": "681",
+      "title": "Communication Cost of Sharding Along an Axis",
+      "difficulty": "medium",
+      "category": "ML Compilers",
+      "url": "https://www.deep-ml.com/math-problems/681",
+      "path": "math/0681-communication-cost-of-sharding-along-an-axis",
+      "first_solved_at": "2026-12-03T17:09:40.475Z",
+      "last_pushed_at": "2026-12-03T17:09:40.475Z"
     }
   }
 }
