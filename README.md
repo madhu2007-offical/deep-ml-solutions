@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**39** solved · 37 problems · 1 labs · 1 math · 0 intuition
+**40** solved · 37 problems · 1 labs · 1 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -61,6 +61,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Communication Cost of Sharding Along an Axis](https://www.deep-ml.com/math-problems/681) | medium | 2026-12-03 | [solution](math/0681-communication-cost-of-sharding-along-an-axis) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-04 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
 
 ---
 

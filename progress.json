@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:09:42.999Z",
+  "generated_at": "2026-12-04T17:48:32.070Z",
   "items": {
     "problem:489": {
       "kind": "problem",
@@ -505,6 +505,19 @@
       "path": "math/0681-communication-cost-of-sharding-along-an-axis",
       "first_solved_at": "2026-12-03T17:09:40.475Z",
       "last_pushed_at": "2026-12-03T17:09:40.475Z"
+    },
+    "intuition:wrong-world": {
+      "kind": "intuition",
+      "id": "wrong-world",
+      "title": "Planning for the wrong world",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/wrong-world",
+      "path": "intuition/wrong-world-planning-for-the-wrong-world",
+      "first_solved_at": "2026-12-04T17:48:28.747Z",
+      "last_pushed_at": "2026-12-04T17:48:28.747Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
