@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**41** solved · 38 problems · 1 labs · 1 math · 1 intuition
+**42** solved · 38 problems · 2 labs · 1 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -56,6 +56,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Tinygrad: Build a Complete Training Loop](https://www.deep-ml.com/labs/34) | easy | 2026-12-02 | [solution](labs/0034-tinygrad-build-a-complete-training-loop) |
+| [MLP with Dropout and BatchNorm](https://www.deep-ml.com/labs/3480fd6b-ee7a-4afd-ba4b-5c934aeab10b) | medium | 2026-12-06 | [solution](labs/3480fd6b-ee7a-4afd-ba4b-5c934aeab10b-mlp-with-dropout-and-batchnorm) |
 
 ## Math
 
