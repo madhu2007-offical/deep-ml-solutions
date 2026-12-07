@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:45:21.243Z",
+  "generated_at": "2026-12-07T17:44:30.270Z",
   "items": {
     "problem:489": {
       "kind": "problem",
@@ -544,6 +544,17 @@
       "last_pushed_at": "2026-12-06T17:45:18.360Z",
       "language": "python",
       "lines": 44
+    },
+    "math:66": {
+      "kind": "math",
+      "id": "66",
+      "title": "Online Softmax: Running Max and Correction",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/66",
+      "path": "math/0066-online-softmax-running-max-and-correction",
+      "first_solved_at": "2026-12-07T17:44:27.736Z",
+      "last_pushed_at": "2026-12-07T17:44:27.736Z"
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**42** solved · 38 problems · 2 labs · 1 math · 1 intuition
+**43** solved · 38 problems · 2 labs · 2 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -63,6 +63,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Communication Cost of Sharding Along an Axis](https://www.deep-ml.com/math-problems/681) | medium | 2026-12-03 | [solution](math/0681-communication-cost-of-sharding-along-an-axis) |
+| [Online Softmax: Running Max and Correction](https://www.deep-ml.com/math-problems/66) | medium | 2026-12-07 | [solution](math/0066-online-softmax-running-max-and-correction) |
 
 ## Intuition
 
