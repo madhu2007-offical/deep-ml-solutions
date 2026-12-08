@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**44** solved · 38 problems · 2 labs · 2 math · 2 intuition
+**45** solved · 38 problems · 2 labs · 2 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -69,6 +69,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Confident or cautious](https://www.deep-ml.com/intuition/temperature) | easy | 2026-12-08 | [solution](intuition/temperature-confident-or-cautious) |
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-04 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-08 | [solution](intuition/yes-or-no-yes-or-no-chances) |
 

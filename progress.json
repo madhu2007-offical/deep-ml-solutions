@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:18:51.968Z",
+  "generated_at": "2026-12-08T17:19:16.067Z",
   "items": {
     "problem:489": {
       "kind": "problem",
@@ -568,6 +568,19 @@
       "last_pushed_at": "2026-12-08T17:18:47.695Z",
       "language": "python",
       "lines": 6
+    },
+    "intuition:temperature": {
+      "kind": "intuition",
+      "id": "temperature",
+      "title": "Confident or cautious",
+      "difficulty": "easy",
+      "category": "Probabilities from scores",
+      "url": "https://www.deep-ml.com/intuition/temperature",
+      "path": "intuition/temperature-confident-or-cautious",
+      "first_solved_at": "2026-12-08T17:19:12.538Z",
+      "last_pushed_at": "2026-12-08T17:19:12.538Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
