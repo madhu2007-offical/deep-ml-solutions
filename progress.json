@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:19:16.067Z",
+  "generated_at": "2026-12-09T17:28:12.681Z",
   "items": {
     "problem:489": {
       "kind": "problem",
@@ -581,6 +581,19 @@
       "last_pushed_at": "2026-12-08T17:19:12.538Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:1155": {
+      "kind": "problem",
+      "id": "1155",
+      "title": "Spreadsheet Formula Engine with Cycle Detection",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/1155",
+      "path": "problems/1155-spreadsheet-formula-engine-with-cycle-detection",
+      "first_solved_at": "2026-12-09T17:28:08.152Z",
+      "last_pushed_at": "2026-12-09T17:28:08.152Z",
+      "language": "python",
+      "lines": 80
     }
   }
 }
