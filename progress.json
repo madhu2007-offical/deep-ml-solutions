@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:11:54.927Z",
+  "generated_at": "2026-12-12T11:40:37.278Z",
   "items": {
     "problem:489": {
       "kind": "problem",
@@ -618,6 +618,19 @@
       "path": "math/0575-optical-flow-brightness-constancy-the-aperture-problem-and-the-lucas-kanade-equations",
       "first_solved_at": "2026-12-11T02:11:49.900Z",
       "last_pushed_at": "2026-12-11T02:11:49.900Z"
+    },
+    "intuition:zoom-in": {
+      "kind": "intuition",
+      "id": "zoom-in",
+      "title": "Zoom in",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/zoom-in",
+      "path": "intuition/zoom-in-zoom-in",
+      "first_solved_at": "2026-12-12T11:40:37.552Z",
+      "last_pushed_at": "2026-12-12T11:40:37.552Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
