@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:51:14.012Z",
+  "generated_at": "2026-12-15T15:33:49.741Z",
   "items": {
     "problem:489": {
       "kind": "problem",
@@ -657,6 +657,17 @@
       "last_pushed_at": "2026-12-14T16:51:05.702Z",
       "language": "python",
       "lines": 45
+    },
+    "math:516": {
+      "kind": "math",
+      "id": "516",
+      "title": "MAML as Empirical Bayes with an Implicit Gaussian Prior",
+      "difficulty": "hard",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/516",
+      "path": "math/0516-maml-as-empirical-bayes-with-an-implicit-gaussian-prior",
+      "first_solved_at": "2026-12-15T15:33:41.501Z",
+      "last_pushed_at": "2026-12-15T15:33:41.501Z"
     }
   }
 }
