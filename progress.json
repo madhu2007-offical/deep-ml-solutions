@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:33:49.741Z",
+  "generated_at": "2026-12-16T17:12:54.804Z",
   "items": {
     "problem:489": {
       "kind": "problem",
@@ -668,6 +668,19 @@
       "path": "math/0516-maml-as-empirical-bayes-with-an-implicit-gaussian-prior",
       "first_solved_at": "2026-12-15T15:33:41.501Z",
       "last_pushed_at": "2026-12-15T15:33:41.501Z"
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-16T17:12:53.732Z",
+      "last_pushed_at": "2026-12-16T17:12:53.732Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
