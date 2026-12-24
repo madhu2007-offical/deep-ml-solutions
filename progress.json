@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:58:03.527Z",
+  "generated_at": "2026-12-24T10:03:51.787Z",
   "items": {
     "problem:489": {
       "kind": "problem",
@@ -755,6 +755,19 @@
       "path": "math/0338-attention-sinks-as-an-extra-softmax-logit",
       "first_solved_at": "2026-12-23T17:58:01.302Z",
       "last_pushed_at": "2026-12-23T17:58:01.302Z"
+    },
+    "intuition:ask-the-wrong-crowd": {
+      "kind": "intuition",
+      "id": "ask-the-wrong-crowd",
+      "title": "Ask the wrong crowd",
+      "difficulty": "easy",
+      "category": "Learning from rewards",
+      "url": "https://www.deep-ml.com/intuition/ask-the-wrong-crowd",
+      "path": "intuition/ask-the-wrong-crowd-ask-the-wrong-crowd",
+      "first_solved_at": "2026-12-24T10:03:50.683Z",
+      "last_pushed_at": "2026-12-24T10:03:50.683Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
