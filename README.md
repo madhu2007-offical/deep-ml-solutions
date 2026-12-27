@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**62** solved · 43 problems · 6 labs · 6 math · 7 intuition
+**63** solved · 43 problems · 6 labs · 7 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -77,6 +77,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Optical Flow: Brightness Constancy, the Aperture Problem and the Lucas-Kanade Equations](https://www.deep-ml.com/math-problems/575) | medium | 2026-12-11 | [solution](math/0575-optical-flow-brightness-constancy-the-aperture-problem-and-the-lucas-kanade-equations) |
 | [Inverting a Classifier: the Langevin Update under a Gaussian Prior](https://www.deep-ml.com/math-problems/481) | hard | 2026-12-19 | [solution](math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior) |
 | [MAML as Empirical Bayes with an Implicit Gaussian Prior](https://www.deep-ml.com/math-problems/516) | hard | 2026-12-15 | [solution](math/0516-maml-as-empirical-bayes-with-an-implicit-gaussian-prior) |
+| [YaRN: Which RoPE Frequencies to Stretch, and by How Much](https://www.deep-ml.com/math-problems/339) | hard | 2026-12-27 | [solution](math/0339-yarn-which-rope-frequencies-to-stretch-and-by-how-much) |
 
 ## Intuition
 

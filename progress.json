@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:01:07.631Z",
+  "generated_at": "2026-12-27T17:50:25.149Z",
   "items": {
     "problem:489": {
       "kind": "problem",
@@ -794,6 +794,17 @@
       "last_pushed_at": "2026-12-26T18:01:05.382Z",
       "language": "python",
       "lines": 51
+    },
+    "math:339": {
+      "kind": "math",
+      "id": "339",
+      "title": "YaRN: Which RoPE Frequencies to Stretch, and by How Much",
+      "difficulty": "hard",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/339",
+      "path": "math/0339-yarn-which-rope-frequencies-to-stretch-and-by-how-much",
+      "first_solved_at": "2026-12-27T17:50:22.103Z",
+      "last_pushed_at": "2026-12-27T17:50:22.103Z"
     }
   }
 }
