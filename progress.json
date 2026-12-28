@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:50:25.149Z",
+  "generated_at": "2026-12-28T05:45:16.078Z",
   "items": {
     "problem:489": {
       "kind": "problem",
@@ -805,6 +805,19 @@
       "path": "math/0339-yarn-which-rope-frequencies-to-stretch-and-by-how-much",
       "first_solved_at": "2026-12-27T17:50:22.103Z",
       "last_pushed_at": "2026-12-27T17:50:22.103Z"
+    },
+    "intuition:at-least-one-right": {
+      "kind": "intuition",
+      "id": "at-least-one-right",
+      "title": "At least one right",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/at-least-one-right",
+      "path": "intuition/at-least-one-right-at-least-one-right",
+      "first_solved_at": "2026-12-28T05:45:12.281Z",
+      "last_pushed_at": "2026-12-28T05:45:12.281Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
