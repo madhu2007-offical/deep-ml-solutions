@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**65** solved · 44 problems · 6 labs · 7 math · 8 intuition
+**66** solved · 44 problems · 7 labs · 7 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -66,6 +66,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Lowest Bits per Character](https://www.deep-ml.com/labs/7f65cc18-cd7d-4ba9-ad67-ad2e50b8667c) | medium | 2026-12-10 | [solution](labs/7f65cc18-cd7d-4ba9-ad67-ad2e50b8667c-lowest-bits-per-character) |
 | [MLP with Dropout and BatchNorm](https://www.deep-ml.com/labs/3480fd6b-ee7a-4afd-ba4b-5c934aeab10b) | medium | 2026-12-06 | [solution](labs/3480fd6b-ee7a-4afd-ba4b-5c934aeab10b-mlp-with-dropout-and-batchnorm) |
 | [MNIST: Design Your Own Tinygrad Optimizer](https://www.deep-ml.com/labs/32) | medium | 2026-12-26 | [solution](labs/0032-mnist-design-your-own-tinygrad-optimizer) |
+| [Tinygrad: Implement Your Own Gradient Descent Training Step](https://www.deep-ml.com/labs/33) | medium | 2026-12-30 | [solution](labs/0033-tinygrad-implement-your-own-gradient-descent-training-step) |
 | [Best Node Classifier with 20 Labels per Class](https://www.deep-ml.com/labs/80ecfc34-f1fb-4216-8dd0-a9c24d764e02) | hard | 2026-12-18 | [solution](labs/80ecfc34-f1fb-4216-8dd0-a9c24d764e02-best-node-classifier-with-20-labels-per-class) |
 
 ## Math
