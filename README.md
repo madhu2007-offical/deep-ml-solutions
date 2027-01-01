@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**67** solved · 44 problems · 7 labs · 8 math · 8 intuition
+**68** solved · 44 problems · 7 labs · 8 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -90,6 +90,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Ask 25 bad judges](https://www.deep-ml.com/intuition/ask-a-hundred-judges) | easy | 2026-12-20 | [solution](intuition/ask-a-hundred-judges-ask-25-bad-judges) |
 | [Ask the wrong crowd](https://www.deep-ml.com/intuition/ask-the-wrong-crowd) | easy | 2026-12-24 | [solution](intuition/ask-the-wrong-crowd-ask-the-wrong-crowd) |
 | [At least one right](https://www.deep-ml.com/intuition/at-least-one-right) | easy | 2026-12-28 | [solution](intuition/at-least-one-right-at-least-one-right) |
+| [Average growth](https://www.deep-ml.com/intuition/average-growth) | easy | 2027-01-01 | [solution](intuition/average-growth-average-growth) |
 | [Confident or cautious](https://www.deep-ml.com/intuition/temperature) | easy | 2026-12-08 | [solution](intuition/temperature-confident-or-cautious) |
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-04 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-08 | [solution](intuition/yes-or-no-yes-or-no-chances) |
